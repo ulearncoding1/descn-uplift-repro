@@ -1,0 +1,32 @@
+loading ...
+use BatchNorm1d
+exp 0 epoch 0 loss 0.6365
+exp 0 epoch 1 loss 0.5266
+exp 0 epoch 2 loss 0.5175
+exp 0 epoch 3 loss 0.5147
+exp 0 epoch 4 loss 0.5134
+use BatchNorm1d
+exp 1 epoch 0 loss 0.6385
+exp 1 epoch 1 loss 0.5320
+exp 1 epoch 2 loss 0.5209
+exp 1 epoch 3 loss 0.5179
+exp 1 epoch 4 loss 0.5159
+use BatchNorm1d
+exp 2 epoch 0 loss 0.6416
+exp 2 epoch 1 loss 0.5283
+exp 2 epoch 2 loss 0.5181
+exp 2 epoch 3 loss 0.5154
+exp 2 epoch 4 loss 0.5141
+use BatchNorm1d
+exp 3 epoch 0 loss 0.6265
+exp 3 epoch 1 loss 0.5314
+exp 3 epoch 2 loss 0.5201
+exp 3 epoch 3 loss 0.5186
+exp 3 epoch 4 loss 0.5163
+use BatchNorm1d
+exp 4 epoch 0 loss 0.6455
+exp 4 epoch 1 loss 0.5324
+exp 4 epoch 2 loss 0.5215
+exp 4 epoch 3 loss 0.5168
+exp 4 epoch 4 loss 0.5162
+saved: C:\Users\USER\Desktop\机器学习期末报告\results\exp_pcesc\PSESC_snipw_c05_test_result.test.npz

@@ -1,0 +1,260 @@
+lr: 0.001
+decay_rate: 0.95
+decay_step_size: 1
+l2: 0.001
+model_name: REPRO_TARNet
+n_experiments: 5
+batch_size: 5000
+share_dim: 128
+base_dim: 64
+reweight_sample: 1
+val_rate: 0.2
+do_rate: 0.1
+normalization: divide
+epochs: 5
+log_step: 50
+pred_step: 1
+optim: Adam
+BatchNorm1d: 'true'
+prpsy_w: 0
+escvr1_w: 0
+escvr0_w: 0
+h1_w: 1
+h0_w: 1
+mu0hat_w: 0
+mu1hat_w: 0
+imb_dist: wass2
+imb_dist_w: 0
+device: cpu
+verbose: 0
+pred_output_dir: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real
+data_train_path: C:\Users\USER\Desktop\机器学习期末报告\data\processed\real_bin_set_full.5.train.npz
+data_test_path: C:\Users\USER\Desktop\机器学习期末报告\data\processed\real_bin_set_full.5.test.npz
+summary_base_dir: C:\Users\USER\Desktop\机器学习期末报告\runs
+loss: log
+overwrite: 1
+sample_alpha: 0
+total_size: 0
+
+C:\Users\USER\Desktop\机器学习期末报告\code\DESCN-main\main.py:862: Hydra14MigrationWarning: 
+The version_base parameter is not specified.
+Hydra will assume defaults for version 1.1.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  @hydra.main(config_path='./conf', config_name='conf_lzd_real_bin_v0_full.yaml')
+2026-12-10 23:54:19,901 - INFO -  shutil.rmtree(C:\Users\USER\Desktop\机器学习期末报告\runs/REPRO_TARNet) ...
+2026-12-10 23:54:21,049 - INFO - training set: x.shape:(667203, 83)
+2026-12-10 23:54:21,148 - INFO - exp_0, Train. x.shape : (667203, 83)
+2026-12-10 23:54:21,149 - INFO - exp_0, Train. mean(t) : 0.2215607613325119
+D:\miniconda\envs\py310\lib\site-packages\numpy\core\fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+D:\miniconda\envs\py310\lib\site-packages\numpy\core\_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+2026-12-10 23:54:21,154 - INFO - exp_0, Train. mean(t) when e=1: nan
+2026-12-10 23:54:21,155 - INFO - exp_0, Train. mean(yf) : 0.019749611616134644
+2026-12-10 23:54:21,161 - INFO - exp_0, Train. mean(yf) when t=1: 0.05663415044546127
+2026-12-10 23:54:21,171 - INFO - exp_0, Train. mean(yf) when t=0: 0.009251468814909458
+2026-12-10 23:54:21,177 - INFO - exp_0, Train. mean(yf) when t=0 and e=1: nan
+2026-12-10 23:54:21,177 - INFO - exp_0, Test. x.shape : torch.Size([181669, 83])
+2026-12-10 23:54:21,179 - INFO - exp_0, Test. mean(t): 0.5211786031723022
+2026-12-10 23:54:21,182 - INFO - exp_0, Test. mean(t) when e=1: 0.5211786031723022
+2026-12-10 23:54:21,182 - INFO - exp_0, Test. mean(yf): 0.03520688787102699
+2026-12-10 23:54:21,185 - INFO - exp_0, Test. mean(yf) when t=1: 0.03699752688407898
+2026-12-10 23:54:21,187 - INFO - exp_0, Test. mean(yf) when t=0: 0.03325784206390381
+2026-12-10 23:54:21,190 - INFO - exp_0, Test. mean(yf) when t=0 and e=1: 0.03325784206390381
+use BatchNorm1d
+2026-12-10 23:54:25,375 - INFO - model saved. pytorch_total_params is 85866
+2026-12-10 23:54:51,710 - INFO - i_exp:0, epoch:0 ,lr_scheduler.step() and new learning rate is : [0.00095]
+2026-12-10 23:54:51,710 - INFO - start to predict ... i_exp:0,epochs:0, train_step:133
+2026-12-10 23:54:51,710 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:54:52,340 - INFO - group_name test_pred_result, epoch, 0, auuc_score: 0.03878750211865778
+2026-12-10 23:54:52,359 - INFO - group_name test_pred_result, epoch 0, total_loss nan
+2026-12-10 23:54:52,361 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[t]) :0.016705000773072243
+2026-12-10 23:54:52,362 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[~t]) :0.016680529341101646
+2026-12-10 23:55:19,116 - INFO - i_exp:0, epoch:1 ,lr_scheduler.step() and new learning rate is : [0.0009025]
+2026-12-10 23:55:19,117 - INFO - start to predict ... i_exp:0,epochs:1, train_step:266
+2026-12-10 23:55:19,117 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:55:19,690 - INFO - group_name test_pred_result, epoch, 1, auuc_score: 0.034434409168163156
+2026-12-10 23:55:19,710 - INFO - group_name test_pred_result, epoch 1, total_loss nan
+2026-12-10 23:55:19,712 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[t]) :0.019213298335671425
+2026-12-10 23:55:19,714 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[~t]) :0.019239289686083794
+2026-12-10 23:55:46,324 - INFO - i_exp:0, epoch:2 ,lr_scheduler.step() and new learning rate is : [0.000857375]
+2026-12-10 23:55:46,325 - INFO - start to predict ... i_exp:0,epochs:2, train_step:399
+2026-12-10 23:55:46,325 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:55:46,896 - INFO - group_name test_pred_result, epoch, 2, auuc_score: 0.017669781859627396
+2026-12-10 23:55:46,916 - INFO - group_name test_pred_result, epoch 2, total_loss nan
+2026-12-10 23:55:46,918 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[t]) :0.008640432730317116
+2026-12-10 23:55:46,920 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[~t]) :0.008670010603964329
+2026-12-10 23:56:11,794 - INFO - i_exp:0, epoch:3 ,lr_scheduler.step() and new learning rate is : [0.0008145062499999999]
+2026-12-10 23:56:11,795 - INFO - start to predict ... i_exp:0,epochs:3, train_step:532
+2026-12-10 23:56:11,795 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:56:12,379 - INFO - group_name test_pred_result, epoch, 3, auuc_score: 0.022611760272669496
+2026-12-10 23:56:12,397 - INFO - group_name test_pred_result, epoch 3, total_loss nan
+2026-12-10 23:56:12,398 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[t]) :0.009472270496189594
+2026-12-10 23:56:12,400 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[~t]) :0.009461712092161179
+2026-12-10 23:56:38,771 - INFO - i_exp:0, epoch:4 ,lr_scheduler.step() and new learning rate is : [0.0007737809374999998]
+2026-12-10 23:56:38,772 - INFO - start to predict ... i_exp:0,epochs:4, train_step:665
+2026-12-10 23:56:38,772 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:56:39,347 - INFO - group_name test_pred_result, epoch, 4, auuc_score: 0.032261465772463645
+2026-12-10 23:56:39,367 - INFO - group_name test_pred_result, epoch 4, total_loss nan
+2026-12-10 23:56:39,368 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[t]) :0.010599859990179539
+2026-12-10 23:56:39,370 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[~t]) :0.01059227716177702
+2026-12-10 23:56:39,378 - INFO - saving predict result as a file...
+2026-12-10 23:56:39,407 - INFO - saving predict result as a file: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real/REPRO_TARNet_test_result.test...done
+2026-12-10 23:56:39,935 - INFO - training set: x.shape:(667203, 83)
+use BatchNorm1d
+2026-12-10 23:57:06,595 - INFO - i_exp:1, epoch:0 ,lr_scheduler.step() and new learning rate is : [0.00095]
+2026-12-10 23:57:06,595 - INFO - start to predict ... i_exp:1,epochs:0, train_step:133
+2026-12-10 23:57:06,596 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:57:07,159 - INFO - group_name test_pred_result, epoch, 0, auuc_score: 0.012204495399495079
+2026-12-10 23:57:07,176 - INFO - group_name test_pred_result, epoch 0, total_loss nan
+2026-12-10 23:57:07,178 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[t]) :0.011395513080060482
+2026-12-10 23:57:07,180 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[~t]) :0.011428277008235455
+2026-12-10 23:57:33,466 - INFO - i_exp:1, epoch:1 ,lr_scheduler.step() and new learning rate is : [0.0009025]
+2026-12-10 23:57:33,467 - INFO - start to predict ... i_exp:1,epochs:1, train_step:266
+2026-12-10 23:57:33,467 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:57:34,017 - INFO - group_name test_pred_result, epoch, 1, auuc_score: 0.02326938442235555
+2026-12-10 23:57:34,036 - INFO - group_name test_pred_result, epoch 1, total_loss nan
+2026-12-10 23:57:34,037 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[t]) :0.010363404639065266
+2026-12-10 23:57:34,039 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[~t]) :0.010363836772739887
+2026-12-10 23:58:00,813 - INFO - i_exp:1, epoch:2 ,lr_scheduler.step() and new learning rate is : [0.000857375]
+2026-12-10 23:58:00,814 - INFO - start to predict ... i_exp:1,epochs:2, train_step:399
+2026-12-10 23:58:00,814 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:58:01,365 - INFO - group_name test_pred_result, epoch, 2, auuc_score: 0.009724738975998034
+2026-12-10 23:58:01,386 - INFO - group_name test_pred_result, epoch 2, total_loss nan
+2026-12-10 23:58:01,387 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[t]) :0.00850125402212143
+2026-12-10 23:58:01,389 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[~t]) :0.008524886332452297
+2026-12-10 23:58:28,021 - INFO - i_exp:1, epoch:3 ,lr_scheduler.step() and new learning rate is : [0.0008145062499999999]
+2026-12-10 23:58:28,022 - INFO - start to predict ... i_exp:1,epochs:3, train_step:532
+2026-12-10 23:58:28,022 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:58:28,570 - INFO - group_name test_pred_result, epoch, 3, auuc_score: -0.003109102208365097
+2026-12-10 23:58:28,589 - INFO - group_name test_pred_result, epoch 3, total_loss nan
+2026-12-10 23:58:28,591 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[t]) :0.00365734426304698
+2026-12-10 23:58:28,592 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[~t]) :0.003682947251945734
+2026-12-10 23:58:55,267 - INFO - i_exp:1, epoch:4 ,lr_scheduler.step() and new learning rate is : [0.0007737809374999998]
+2026-12-10 23:58:55,267 - INFO - start to predict ... i_exp:1,epochs:4, train_step:665
+2026-12-10 23:58:55,267 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:58:55,823 - INFO - group_name test_pred_result, epoch, 4, auuc_score: 0.03287940577283694
+2026-12-10 23:58:55,843 - INFO - group_name test_pred_result, epoch 4, total_loss nan
+2026-12-10 23:58:55,845 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[t]) :0.01059922855347395
+2026-12-10 23:58:55,846 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[~t]) :0.010600930079817772
+2026-12-10 23:58:55,864 - INFO - saving predict result as a file...
+2026-12-10 23:58:55,943 - INFO - saving predict result as a file: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real/REPRO_TARNet_test_result.test...done
+2026-12-10 23:58:56,413 - INFO - training set: x.shape:(667203, 83)
+use BatchNorm1d
+2026-12-10 23:59:23,562 - INFO - i_exp:2, epoch:0 ,lr_scheduler.step() and new learning rate is : [0.00095]
+2026-12-10 23:59:23,562 - INFO - start to predict ... i_exp:2,epochs:0, train_step:133
+2026-12-10 23:59:23,562 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:59:24,147 - INFO - group_name test_pred_result, epoch, 0, auuc_score: 0.002733301663611655
+2026-12-10 23:59:24,166 - INFO - group_name test_pred_result, epoch 0, total_loss nan
+2026-12-10 23:59:24,167 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[t]) :0.009531310759484768
+2026-12-10 23:59:24,169 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[~t]) :0.009594478644430637
+2026-12-10 23:59:50,931 - INFO - i_exp:2, epoch:1 ,lr_scheduler.step() and new learning rate is : [0.0009025]
+2026-12-10 23:59:50,932 - INFO - start to predict ... i_exp:2,epochs:1, train_step:266
+2026-12-10 23:59:50,932 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-10 23:59:51,498 - INFO - group_name test_pred_result, epoch, 1, auuc_score: 0.03688082356906188
+2026-12-10 23:59:51,518 - INFO - group_name test_pred_result, epoch 1, total_loss nan
+2026-12-10 23:59:51,519 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[t]) :0.012081533670425415
+2026-12-10 23:59:51,521 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[~t]) :0.012076543644070625
+2026-12-11 00:00:19,033 - INFO - i_exp:2, epoch:2 ,lr_scheduler.step() and new learning rate is : [0.000857375]
+2026-12-11 00:00:19,034 - INFO - start to predict ... i_exp:2,epochs:2, train_step:399
+2026-12-11 00:00:19,034 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:00:19,599 - INFO - group_name test_pred_result, epoch, 2, auuc_score: 0.01579836068739342
+2026-12-11 00:00:19,618 - INFO - group_name test_pred_result, epoch 2, total_loss nan
+2026-12-11 00:00:19,619 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[t]) :0.011459055356681347
+2026-12-11 00:00:19,621 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[~t]) :0.011478306725621223
+2026-12-11 00:00:46,124 - INFO - i_exp:2, epoch:3 ,lr_scheduler.step() and new learning rate is : [0.0008145062499999999]
+2026-12-11 00:00:46,125 - INFO - start to predict ... i_exp:2,epochs:3, train_step:532
+2026-12-11 00:00:46,125 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:00:46,684 - INFO - group_name test_pred_result, epoch, 3, auuc_score: 0.003174524573787424
+2026-12-11 00:00:46,711 - INFO - group_name test_pred_result, epoch 3, total_loss nan
+2026-12-11 00:00:46,712 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[t]) :0.006772179622203112
+2026-12-11 00:00:46,714 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[~t]) :0.0068070474080741405
+2026-12-11 00:01:15,714 - INFO - i_exp:2, epoch:4 ,lr_scheduler.step() and new learning rate is : [0.0007737809374999998]
+2026-12-11 00:01:15,714 - INFO - start to predict ... i_exp:2,epochs:4, train_step:665
+2026-12-11 00:01:15,715 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:01:16,502 - INFO - group_name test_pred_result, epoch, 4, auuc_score: -0.007380237986003652
+2026-12-11 00:01:16,527 - INFO - group_name test_pred_result, epoch 4, total_loss nan
+2026-12-11 00:01:16,529 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[t]) :0.005486470181494951
+2026-12-11 00:01:16,531 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[~t]) :0.0055258930660784245
+2026-12-11 00:01:16,570 - INFO - saving predict result as a file...
+2026-12-11 00:01:16,704 - INFO - saving predict result as a file: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real/REPRO_TARNet_test_result.test...done
+2026-12-11 00:01:17,451 - INFO - training set: x.shape:(667203, 83)
+use BatchNorm1d
+2026-12-11 00:01:55,071 - INFO - i_exp:3, epoch:0 ,lr_scheduler.step() and new learning rate is : [0.00095]
+2026-12-11 00:01:55,073 - INFO - start to predict ... i_exp:3,epochs:0, train_step:133
+2026-12-11 00:01:55,073 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:01:55,694 - INFO - group_name test_pred_result, epoch, 0, auuc_score: 0.007509223963209291
+2026-12-11 00:01:55,715 - INFO - group_name test_pred_result, epoch 0, total_loss nan
+2026-12-11 00:01:55,717 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[t]) :0.009599786251783371
+2026-12-11 00:01:55,718 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[~t]) :0.009703586809337139
+2026-12-11 00:02:26,335 - INFO - i_exp:3, epoch:1 ,lr_scheduler.step() and new learning rate is : [0.0009025]
+2026-12-11 00:02:26,336 - INFO - start to predict ... i_exp:3,epochs:1, train_step:266
+2026-12-11 00:02:26,337 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:02:26,911 - INFO - group_name test_pred_result, epoch, 1, auuc_score: 0.031282869401136476
+2026-12-11 00:02:26,931 - INFO - group_name test_pred_result, epoch 1, total_loss nan
+2026-12-11 00:02:26,933 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[t]) :0.01688144914805889
+2026-12-11 00:02:26,935 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[~t]) :0.016887241974473
+2026-12-11 00:02:55,542 - INFO - i_exp:3, epoch:2 ,lr_scheduler.step() and new learning rate is : [0.000857375]
+2026-12-11 00:02:55,543 - INFO - start to predict ... i_exp:3,epochs:2, train_step:399
+2026-12-11 00:02:55,543 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:02:56,148 - INFO - group_name test_pred_result, epoch, 2, auuc_score: 0.010991330104055997
+2026-12-11 00:02:56,171 - INFO - group_name test_pred_result, epoch 2, total_loss nan
+2026-12-11 00:02:56,173 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[t]) :0.01480047032237053
+2026-12-11 00:02:56,174 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[~t]) :0.01484011672437191
+2026-12-11 00:03:25,007 - INFO - i_exp:3, epoch:3 ,lr_scheduler.step() and new learning rate is : [0.0008145062499999999]
+2026-12-11 00:03:25,007 - INFO - start to predict ... i_exp:3,epochs:3, train_step:532
+2026-12-11 00:03:25,008 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:03:25,662 - INFO - group_name test_pred_result, epoch, 3, auuc_score: -0.005066467060483781
+2026-12-11 00:03:25,684 - INFO - group_name test_pred_result, epoch 3, total_loss nan
+2026-12-11 00:03:25,686 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[t]) :0.0040135434828698635
+2026-12-11 00:03:25,687 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[~t]) :0.0040195356123149395
+2026-12-11 00:03:55,000 - INFO - i_exp:3, epoch:4 ,lr_scheduler.step() and new learning rate is : [0.0007737809374999998]
+2026-12-11 00:03:55,001 - INFO - start to predict ... i_exp:3,epochs:4, train_step:665
+2026-12-11 00:03:55,001 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:03:55,598 - INFO - group_name test_pred_result, epoch, 4, auuc_score: 0.010335680373680928
+2026-12-11 00:03:55,620 - INFO - group_name test_pred_result, epoch 4, total_loss nan
+2026-12-11 00:03:55,622 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[t]) :0.00881551206111908
+2026-12-11 00:03:55,624 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[~t]) :0.00880949292331934
+2026-12-11 00:03:55,681 - INFO - saving predict result as a file...
+2026-12-11 00:03:55,804 - INFO - saving predict result as a file: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real/REPRO_TARNet_test_result.test...done
+2026-12-11 00:03:56,441 - INFO - training set: x.shape:(667203, 83)
+use BatchNorm1d
+2026-12-11 00:04:25,118 - INFO - i_exp:4, epoch:0 ,lr_scheduler.step() and new learning rate is : [0.00095]
+2026-12-11 00:04:25,119 - INFO - start to predict ... i_exp:4,epochs:0, train_step:133
+2026-12-11 00:04:25,119 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:04:25,729 - INFO - group_name test_pred_result, epoch, 0, auuc_score: 0.010717911753764601
+2026-12-11 00:04:25,751 - INFO - group_name test_pred_result, epoch 0, total_loss nan
+2026-12-11 00:04:25,753 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[t]) :0.008763227611780167
+2026-12-11 00:04:25,755 - INFO - p_tau test_pred_result, epoch, 0 , mean(p_tau[~t]) :0.008801950141787529
+2026-12-11 00:04:53,940 - INFO - i_exp:4, epoch:1 ,lr_scheduler.step() and new learning rate is : [0.0009025]
+2026-12-11 00:04:53,940 - INFO - start to predict ... i_exp:4,epochs:1, train_step:266
+2026-12-11 00:04:53,940 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:04:54,696 - INFO - group_name test_pred_result, epoch, 1, auuc_score: 0.012549262278112844
+2026-12-11 00:04:54,715 - INFO - group_name test_pred_result, epoch 1, total_loss nan
+2026-12-11 00:04:54,717 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[t]) :0.009243839420378208
+2026-12-11 00:04:54,718 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[~t]) :0.009246655739843845
+2026-12-11 00:05:23,257 - INFO - i_exp:4, epoch:2 ,lr_scheduler.step() and new learning rate is : [0.000857375]
+2026-12-11 00:05:23,257 - INFO - start to predict ... i_exp:4,epochs:2, train_step:399
+2026-12-11 00:05:23,258 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:05:23,857 - INFO - group_name test_pred_result, epoch, 2, auuc_score: 0.017733774362298622
+2026-12-11 00:05:23,880 - INFO - group_name test_pred_result, epoch 2, total_loss nan
+2026-12-11 00:05:23,882 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[t]) :0.013141857460141182
+2026-12-11 00:05:23,884 - INFO - p_tau test_pred_result, epoch, 2 , mean(p_tau[~t]) :0.013140428811311722
+2026-12-11 00:05:52,365 - INFO - i_exp:4, epoch:3 ,lr_scheduler.step() and new learning rate is : [0.0008145062499999999]
+2026-12-11 00:05:52,366 - INFO - start to predict ... i_exp:4,epochs:3, train_step:532
+2026-12-11 00:05:52,366 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:05:52,905 - INFO - group_name test_pred_result, epoch, 3, auuc_score: 0.007430835562110334
+2026-12-11 00:05:52,928 - INFO - group_name test_pred_result, epoch 3, total_loss nan
+2026-12-11 00:05:52,931 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[t]) :0.004888833966106176
+2026-12-11 00:05:52,934 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[~t]) :0.004910456482321024
+2026-12-11 00:06:17,220 - INFO - i_exp:4, epoch:4 ,lr_scheduler.step() and new learning rate is : [0.0007737809374999998]
+2026-12-11 00:06:17,220 - INFO - start to predict ... i_exp:4,epochs:4, train_step:665
+2026-12-11 00:06:17,220 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 00:06:17,773 - INFO - group_name test_pred_result, epoch, 4, auuc_score: 0.01789321624427841
+2026-12-11 00:06:17,798 - INFO - group_name test_pred_result, epoch 4, total_loss nan
+2026-12-11 00:06:17,799 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[t]) :0.007953192107379436
+2026-12-11 00:06:17,801 - INFO - p_tau test_pred_result, epoch, 4 , mean(p_tau[~t]) :0.007921002805233002
+2026-12-11 00:06:17,850 - INFO - saving predict result as a file...
+2026-12-11 00:06:17,990 - INFO - saving predict result as a file: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real/REPRO_TARNet_test_result.test...done

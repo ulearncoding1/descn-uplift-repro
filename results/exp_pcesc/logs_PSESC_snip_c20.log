@@ -1,0 +1,32 @@
+loading ...
+use BatchNorm1d
+exp 0 epoch 0 loss 0.7276
+exp 0 epoch 1 loss 0.6003
+exp 0 epoch 2 loss 0.5898
+exp 0 epoch 3 loss 0.5857
+exp 0 epoch 4 loss 0.5845
+use BatchNorm1d
+exp 1 epoch 0 loss 0.7278
+exp 1 epoch 1 loss 0.6059
+exp 1 epoch 2 loss 0.5934
+exp 1 epoch 3 loss 0.5904
+exp 1 epoch 4 loss 0.5878
+use BatchNorm1d
+exp 2 epoch 0 loss 0.7307
+exp 2 epoch 1 loss 0.6027
+exp 2 epoch 2 loss 0.5907
+exp 2 epoch 3 loss 0.5874
+exp 2 epoch 4 loss 0.5858
+use BatchNorm1d
+exp 3 epoch 0 loss 0.7127
+exp 3 epoch 1 loss 0.6044
+exp 3 epoch 2 loss 0.5927
+exp 3 epoch 3 loss 0.5903
+exp 3 epoch 4 loss 0.5875
+use BatchNorm1d
+exp 4 epoch 0 loss 0.7365
+exp 4 epoch 1 loss 0.6055
+exp 4 epoch 2 loss 0.5935
+exp 4 epoch 3 loss 0.5891
+exp 4 epoch 4 loss 0.5883
+saved: C:\Users\USER\Desktop\鏈哄櫒瀛︿範鏈熸湯鎶ュ憡\results\exp_pcesc\PSESC_snip_c20_test_result.test.npz

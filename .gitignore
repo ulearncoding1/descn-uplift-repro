@@ -1,0 +1,25 @@
+# ---------- 本地大数据 / 运行产物（不入库，保留在本地） ----------
+# data/            原始数据 + 预处理 npz（合计 2.3 GB）
+# env_wheels/      离线安装包（torch wheel，192 MB）
+# runs/            训练过程 tensorboard 日志（含主机名）
+/data/
+/env_wheels/
+/runs/
+
+# 逐模型测试集预测文件（约 70 MB/个，可由 code/run_repro.py 重新生成）
+results/**/*.npz
+
+# 课程提交用的打包副本（本地保留，不入库；其中为脱敏前的旧版本）
+/attachments/*.zip
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

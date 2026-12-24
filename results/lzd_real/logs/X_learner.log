@@ -1,0 +1,125 @@
+lr: 0.001
+decay_rate: 0.95
+decay_step_size: 1
+l2: 0.001
+use_ps: 0
+model_name: REPRO_X_learner
+n_experiments: 5
+batch_size: 5000
+base_dim: 128
+val_rate: 0.2
+do_rate: 0.1
+normalization: divide
+epochs: 5
+log_step: 1
+pred_step: 1
+optim: Adam
+device: cpu
+verbose: 0
+pred_output_dir: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real
+data_train_path: C:\Users\USER\Desktop\机器学习期末报告\data\processed\real_bin_set_full.5.train.npz
+data_test_path: C:\Users\USER\Desktop\机器学习期末报告\data\processed\real_bin_set_full.5.test.npz
+summary_base_dir: C:\Users\USER\Desktop\机器学习期末报告\runs
+overwrite: 1
+sample_alpha: 0
+total_size: 0
+
+C:\Users\USER\Desktop\机器学习期末报告\code\DESCN-main\x_learner_main.py:644: Hydra14MigrationWarning: 
+The version_base parameter is not specified.
+Hydra will assume defaults for version 1.1.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  @hydra.main(config_path='./conf', config_name='conf_lzd_real_x_learner.yaml')
+2026-12-11 02:14:00,166 - INFO -  shutil.rmtree(C:\Users\USER\Desktop\机器学习期末报告\runs/REPRO_X_learner) ...
+2026-12-11 02:14:01,139 - INFO - training set: x.shape:(667203, 83)
+2026-12-11 02:14:01,223 - INFO - exp_0, Train. x.shape : (834003, 83)
+2026-12-11 02:14:01,224 - INFO - exp_0, Train. mean(t) : 0.22158193588256836
+D:\miniconda\envs\py310\lib\site-packages\numpy\core\fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+D:\miniconda\envs\py310\lib\site-packages\numpy\core\_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+2026-12-11 02:14:01,230 - INFO - exp_0, Train. mean(t) when e=1: nan
+2026-12-11 02:14:01,232 - INFO - exp_0, Train. mean(yf) : 0.0198440533131361
+2026-12-11 02:14:01,239 - INFO - exp_0, Train. mean(yf) when t=1: 0.0565638542175293
+2026-12-11 02:14:01,248 - INFO - exp_0, Train. mean(yf) when t=0: 0.009391515515744686
+2026-12-11 02:14:01,253 - INFO - exp_0, Train. mean(yf) when t=0 and e=1: nan
+2026-12-11 02:14:01,253 - INFO - exp_0, Test. x.shape : torch.Size([181669, 83])
+2026-12-11 02:14:01,258 - INFO - exp_0, Test. mean(t): 0.5211786031723022
+2026-12-11 02:14:01,260 - INFO - exp_0, Test. mean(t) when e=1: 0.5211786031723022
+2026-12-11 02:14:01,260 - INFO - exp_0, Test. mean(yf): 0.03520688787102699
+2026-12-11 02:14:01,262 - INFO - exp_0, Test. mean(yf) when t=1: 0.03699752688407898
+2026-12-11 02:14:01,264 - INFO - exp_0, Test. mean(yf) when t=0: 0.03325784206390381
+2026-12-11 02:14:01,266 - INFO - exp_0, Test. mean(yf) when t=0 and e=1: 0.03325784206390381
+2026-12-11 02:14:04,015 - INFO - exp_i:0,  epoch:0 ...
+2026-12-11 02:14:50,675 - INFO - i_exp:0, name:mu_c, epoch:0, new learning rate is: [0.00095]
+2026-12-11 02:14:50,675 - INFO - i_exp:0, name:mu_t, epoch:0, new learning rate is: [0.00095]
+D:\miniconda\envs\py310\lib\site-packages\torch\optim\lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+2026-12-11 02:14:50,684 - INFO - i_exp:0, name:propensity, epoch:0, new learning rate is: [0.00095]
+2026-12-11 02:14:50,684 - INFO - exp_i:0,  epoch:1 ...
+2026-12-11 02:15:48,376 - INFO - i_exp:0, name:tau_c, epoch:1, new learning rate is: [0.00095]
+2026-12-11 02:15:48,376 - INFO - i_exp:0, name:tau_t, epoch:1, new learning rate is: [0.00095]
+2026-12-11 02:15:48,376 - INFO - start to predict ... i_exp:0,epochs:1, train_step:266
+2026-12-11 02:15:48,376 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 02:15:48,582 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[t]) :0.010599901899695396
+2026-12-11 02:15:48,584 - INFO - p_tau test_pred_result, epoch, 1 , mean(p_tau[~t]) :0.010645134374499321
+2026-12-11 02:15:49,415 - INFO - group_name test_pred_result, epoch, 1, auuc_score: 0.0036514350491156974
+2026-12-11 02:15:49,415 - INFO - exp_i:0,  epoch:2 ...
+2026-12-11 02:16:31,232 - INFO - i_exp:0, name:mu_c, epoch:2, new learning rate is: [0.0009025]
+2026-12-11 02:16:31,232 - INFO - i_exp:0, name:mu_t, epoch:2, new learning rate is: [0.0009025]
+2026-12-11 02:16:31,232 - INFO - i_exp:0, name:propensity, epoch:2, new learning rate is: [0.0009025]
+2026-12-11 02:16:31,232 - INFO - exp_i:0,  epoch:3 ...
+2026-12-11 02:17:26,643 - INFO - i_exp:0, name:tau_c, epoch:3, new learning rate is: [0.0009025]
+2026-12-11 02:17:26,644 - INFO - i_exp:0, name:tau_t, epoch:3, new learning rate is: [0.0009025]
+2026-12-11 02:17:26,644 - INFO - start to predict ... i_exp:0,epochs:3, train_step:532
+2026-12-11 02:17:26,644 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 02:17:26,841 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[t]) :0.012511150911450386
+2026-12-11 02:17:26,842 - INFO - p_tau test_pred_result, epoch, 3 , mean(p_tau[~t]) :0.012747446075081825
+2026-12-11 02:17:27,602 - INFO - group_name test_pred_result, epoch, 3, auuc_score: 0.008035695422209744
+2026-12-11 02:17:27,602 - INFO - exp_i:0,  epoch:4 ...
+2026-12-11 02:18:08,666 - INFO - i_exp:0, name:mu_c, epoch:4, new learning rate is: [0.000857375]
+2026-12-11 02:18:08,667 - INFO - i_exp:0, name:mu_t, epoch:4, new learning rate is: [0.000857375]
+2026-12-11 02:18:08,667 - INFO - i_exp:0, name:propensity, epoch:4, new learning rate is: [0.000857375]
+2026-12-11 02:18:08,667 - INFO - exp_i:0,  epoch:5 ...
+2026-12-11 02:19:01,752 - INFO - i_exp:0, name:tau_c, epoch:5, new learning rate is: [0.000857375]
+2026-12-11 02:19:01,752 - INFO - i_exp:0, name:tau_t, epoch:5, new learning rate is: [0.000857375]
+2026-12-11 02:19:01,752 - INFO - start to predict ... i_exp:0,epochs:5, train_step:798
+2026-12-11 02:19:01,753 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 02:19:01,928 - INFO - p_tau test_pred_result, epoch, 5 , mean(p_tau[t]) :0.008805638179183006
+2026-12-11 02:19:01,929 - INFO - p_tau test_pred_result, epoch, 5 , mean(p_tau[~t]) :0.008708341047167778
+2026-12-11 02:19:02,576 - INFO - group_name test_pred_result, epoch, 5, auuc_score: -0.0008921135385590484
+2026-12-11 02:19:02,577 - INFO - exp_i:0,  epoch:6 ...
+2026-12-11 02:19:38,674 - INFO - i_exp:0, name:mu_c, epoch:6, new learning rate is: [0.0008145062499999999]
+2026-12-11 02:19:38,674 - INFO - i_exp:0, name:mu_t, epoch:6, new learning rate is: [0.0008145062499999999]
+2026-12-11 02:19:38,674 - INFO - i_exp:0, name:propensity, epoch:6, new learning rate is: [0.0008145062499999999]
+2026-12-11 02:19:38,674 - INFO - exp_i:0,  epoch:7 ...
+2026-12-11 02:20:32,139 - INFO - i_exp:0, name:tau_c, epoch:7, new learning rate is: [0.0008145062499999999]
+2026-12-11 02:20:32,139 - INFO - i_exp:0, name:tau_t, epoch:7, new learning rate is: [0.0008145062499999999]
+2026-12-11 02:20:32,139 - INFO - start to predict ... i_exp:0,epochs:7, train_step:1064
+2026-12-11 02:20:32,140 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 02:20:32,326 - INFO - p_tau test_pred_result, epoch, 7 , mean(p_tau[t]) :0.008316180668771267
+2026-12-11 02:20:32,327 - INFO - p_tau test_pred_result, epoch, 7 , mean(p_tau[~t]) :0.0084160091355443
+2026-12-11 02:20:33,039 - INFO - group_name test_pred_result, epoch, 7, auuc_score: 0.02018284362518964
+2026-12-11 02:20:33,040 - INFO - exp_i:0,  epoch:8 ...
+2026-12-11 12:43:24,938 - INFO - i_exp:0, name:mu_c, epoch:8, new learning rate is: [0.0007737809374999998]
+2026-12-11 12:43:24,938 - INFO - i_exp:0, name:mu_t, epoch:8, new learning rate is: [0.0007737809374999998]
+2026-12-11 12:43:24,939 - INFO - i_exp:0, name:propensity, epoch:8, new learning rate is: [0.0007737809374999998]
+2026-12-11 12:43:24,939 - INFO - exp_i:0,  epoch:9 ...
+2026-12-11 12:45:21,968 - INFO - i_exp:0, name:tau_c, epoch:9, new learning rate is: [0.0007737809374999998]
+2026-12-11 12:45:21,968 - INFO - i_exp:0, name:tau_t, epoch:9, new learning rate is: [0.0007737809374999998]
+2026-12-11 12:45:21,968 - INFO - start to predict ... i_exp:0,epochs:9, train_step:1330
+2026-12-11 12:45:21,968 - INFO - group_name:test_pred_result, evalWithData... -----------------------------------
+2026-12-11 12:45:22,319 - INFO - p_tau test_pred_result, epoch, 9 , mean(p_tau[t]) :0.009674607776105404
+2026-12-11 12:45:22,322 - INFO - p_tau test_pred_result, epoch, 9 , mean(p_tau[~t]) :0.009775081649422646
+2026-12-11 12:45:23,936 - INFO - group_name test_pred_result, epoch, 9, auuc_score: 0.028247630370091634
+2026-12-11 12:45:23,941 - INFO - saving predict result as a file...
+2026-12-11 12:45:23,951 - INFO - saving predict result as a file: C:\Users\USER\Desktop\机器学习期末报告\results\lzd_real/REPRO_X_learner_test_result.test...done
+2026-12-11 12:45:24,522 - INFO - training set: x.shape:(667203, 83)
+2026-12-11 12:45:24,613 - INFO - exp_i:1,  epoch:0 ...
+2026-12-11 12:46:43,640 - INFO - i_exp:1, name:mu_c, epoch:0, new learning rate is: [0.00095]
+2026-12-11 12:46:43,641 - INFO - i_exp:1, name:mu_t, epoch:0, new learning rate is: [0.00095]
+D:\miniconda\envs\py310\lib\site-packages\torch\optim\lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+2026-12-11 12:46:43,642 - INFO - i_exp:1, name:propensity, epoch:0, new learning rate is: [0.00095]
+2026-12-11 12:46:43,642 - INFO - exp_i:1,  epoch:1 ...

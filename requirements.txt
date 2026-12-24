@@ -1,0 +1,13 @@
+# 本仓库自有脚本（code/*.py）的实际运行环境：Python 3.10（Windows）
+# 安装：pip install -r requirements.txt
+# 说明：torch 用 CPU 版即可（本次实验在 torch 2.4.1+cpu、8 线程 CPU 上运行）。
+# code/DESCN-main/ 另自带一份 requirements.txt，那是上游论文的原始版本
+# （torch 1.10.1 / numpy 1.19.5 等），与本次实际运行版本不一致，仅供参考。
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+python-docx==1.2.0
+omegaconf==2.3.1
+scikit-uplift==0.5.1
+torch==2.4.1
